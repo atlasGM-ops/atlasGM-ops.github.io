@@ -1,15 +1,39 @@
 [
   {
-    "id": "p1794017838159",
-    "nombre": "Remera personalizado estetico",
+    "id": "p1796002867236",
+    "nombre": "top strapless y falda larga tubo",
+    "tipo": "Otro",
+    "tag": "estampada",
+    "precio": 180000,
+    "desc": "conjunto de top strapless y falda larga tubo, estampados con estilo gótico/cyber sigilism en rojo sobre negro.",
+    "estado": "disponible",
+    "badge": "En stock",
+    "alta": "2026-11-30",
+    "foto": "assets/top-strapless-y-falda-larga-tubo-p1796002867236.jpg"
+  },
+  {
+    "id": "p1796002636672",
+    "nombre": "Pantalon jean Baggy",
+    "tipo": "Pantalon",
+    "tag": "estampada",
+    "precio": 85000,
+    "desc": "Jean Baggy estampado máximo en ambas piernas estilo floral gótico. Diseño nuevo",
+    "estado": "disponible",
+    "badge": "Ultimas unidades",
+    "alta": "2026-11-30",
+    "foto": "assets/pantalon-jean-baggy-p1796002636672.jpg"
+  },
+  {
+    "id": "p1796002321255",
+    "nombre": "Remera dogs fury",
     "tipo": "Remera",
     "tag": "estampada",
     "precio": 30000,
-    "desc": "A pedido, personalizado para parejas, individuales, piyamas.\ncolores vivos de calidad",
+    "desc": "Remera al cuerpo con diseño  original estampado elegante en blanco y negro.",
     "estado": "disponible",
     "badge": "En stock",
-    "alta": "2026-11-07",
-    "foto": "assets/remera-personalizado-estetico-p1794017838159.jpg"
+    "alta": "2026-11-30",
+    "foto": "assets/remera-dogs-fury-p1796002321255.jpg"
   },
   {
     "id": "p1794017185878",
@@ -40,22 +64,12 @@
     "nombre": "Pantalon Windows XP",
     "tipo": "Pantalon",
     "tag": "pantalon",
-    "precio": 45000,
+    "precio": 55000,
     "desc": "Negro, calce oversize. Grafico del clasico error de ventanas y puntero pixelado en la pierna izquierda.",
-    "foto": "assets/pantalon-windows-xp.jpg",
     "estado": "disponible",
-    "alta": "2026-11-05"
-  },
-  {
-    "id": "p2",
-    "nombre": "Remera Souls Not Faces",
-    "tipo": "Remera",
-    "tag": "estampada",
-    "precio": 30000,
-    "desc": "Acid wash negro. Frente con tira de fotogramas y frase; espalda con ilustracion manga y flores.",
-    "foto": "assets/remera-souls-not-faces.jpg",
-    "estado": "disponible",
-    "alta": "2026-11-05"
+    "badge": "En stock",
+    "alta": "2026-11-05",
+    "foto": "assets/pantalon-windows-xp.jpg"
   },
   {
     "id": "p3",
@@ -98,28 +112,6 @@
     "precio": 30000,
     "desc": "Base jaspeada. Busto clasico y caligrafia gotica; ojo radiante y flores en la espalda.",
     "foto": "assets/remera-forever-young.jpg",
-    "estado": "disponible",
-    "alta": "2026-11-05"
-  },
-  {
-    "id": "p7",
-    "nombre": "Remera Candlemass",
-    "tipo": "Remera",
-    "tag": "estampada",
-    "precio": 30000,
-    "desc": "Acid wash negro. Logo gotico de la banda al frente y calavera con huesos en la espalda.",
-    "foto": "assets/remera-candlemass.jpg",
-    "estado": "disponible",
-    "alta": "2026-11-05"
-  },
-  {
-    "id": "p8",
-    "nombre": "Remera Forever Young Coleccion",
-    "tipo": "Remera",
-    "tag": "estampada",
-    "precio": 30000,
-    "desc": "Variantes de color de la linea Forever Young, presentadas como pieza de catalogo.",
-    "foto": "assets/catalogo-forever-young.jpg",
     "estado": "disponible",
     "alta": "2026-11-05"
   }
